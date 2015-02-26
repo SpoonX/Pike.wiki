@@ -5,9 +5,10 @@ These are brain farts I had about this project and didn't want to forget.
 * How to talk to the API. the solution in `bridge` is alright.
 * Sockets or XHR. Is there any "live" going on? On the other hand, live means I can send events for maintenance etc.
 
-### Stack
-* Real templates? Use [Rivets](http://rivetsjs.com/).
+### Stack (this one's a bitch)
+* Real templates? Use [Rivets](http://rivetsjs.com/) because, binding.
 * Require.js compiled with almond. Set this up properly first!
+* ^ On second thought, perhaps I should re-visit browserify.
 * Fuck IE 9 and lower. Use zepto.
 * Let's give [gulp](http://gulpjs.com/) a go.
 * Bootstrap 3 (try using mixins to keep set of deps minimal).
